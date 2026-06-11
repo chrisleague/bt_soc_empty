@@ -1,0 +1,6 @@
+{
+  "sdkRoot" : "/Users/cmleague/.silabs/slt/installs/conan/p/simpl418dd9bdfa44b/p/",
+  "apackRoot" : "/Users/cmleague/.silabs/slt/installs/conan/p/simpl418dd9bdfa44b/p/protocol/bluetooth/bin/gatt",
+  "partOpn" : "bgm240sb22vna",
+  "boards" : "none"
+}
